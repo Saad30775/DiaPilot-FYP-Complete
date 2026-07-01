@@ -1,4 +1,4 @@
-# DiaPilot — AI-Powered Diabetes Prevention & Management System
+# DiaPilot — Diabetes Prevention & Management System
 
 DiaPilot is a mobile health application for diabetes prevention and management, combining a React Native app, a machine learning backend, and a Vercel-hosted authentication flow.
 
