@@ -1,22 +1,32 @@
 # DiaPilot — AI-Powered Diabetes Prevention & Management System
 
-A complete diabetes prevention and management system consisting of three components:
+DiaPilot is a mobile health application for diabetes prevention and management, combining a React Native app, a machine learning backend, and a Vercel-hosted authentication flow.
+
+---
 
 ## Components
 
 ### 📱 Mobile App (React Native + Expo)
-The main patient-facing mobile application.
 🔗 https://github.com/Saad30775/Diapilot-FYP
 
-### 🤖 AI Backend (Python Flask + DNN Model)
-The machine learning backend — diet plan generation, DNN model,
-exercise recommendation engine.
+Patient-facing mobile app with risk assessment, AI-generated 30-day diet and exercise plans, daily check-ins, progress analytics, medication reminders, Gemini-powered chatbot, and English/Urdu support.
+
+---
+
+### 🤖 AI Backend (Python Flask + ML Models)
 🔗 https://github.com/Saad30775/Diapilot_Models_Experiments
 
-### 🔐 Authentication Pages (Deployed on Vercel)
-Email verification and password reset web pages, deployed on Vercel
-and accessed by the mobile app during the auth flow.
+Machine learning backend with four trained recommendation models (KNN, XGBoost, Random Forest, DNN) compared experimentally. The DNN is the production model, served via a Flask API that generates personalized diet and exercise plans in under one second.
+
+---
+
+### 🔐 Authentication Pages (Vercel)
 🔗 https://github.com/Saad30775/diapilot-auth
 
-## System Overview
-[brief description of how the three pieces connect]
+Email verification and password reset pages deployed on Vercel, accessed by the app during the Appwrite authentication flow.
+
+---
+
+## Team
+GIFT University — Final Year Project (Capstone 2)
+Supervised by Mam Sajiya Tariq
